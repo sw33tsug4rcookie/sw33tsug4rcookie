@@ -1,5 +1,4 @@
-not on pt as much atm , taking time off to focus on therapy and irl stuff. dniuf if you see me online , im probably not even looking at the tab
-
+getting reworked completelyyyy abc for another mooncookie theme !!
 
 <br><p align="center">![visitors](https://visitor-badge.laobi.icu/badge?page_id=sw33tsug4rcookie&left_text=Sweets&left_color=%23c00707&right_color=%230e880c)
 <br><p align="center">[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Edu+VIC+WA+NT+Hand&weight=500&pause=1000&color=F72E4B&background=FF89DD00&center=true&vCenter=true&width=435&lines=Did+I+smudge+my+icing+makeup...%3F;Do+I+smell+a+scent+of+cinnamon%3F+Or+is+it+just+me%3F;I+hope+I'll+have+time+to+bake+after+this...;Ding!+Finished+to+perfection...!)](https://git.io/typing-svg)
